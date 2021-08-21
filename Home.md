@@ -29,7 +29,6 @@ CleanReed currently being hosted on [gh-pages](https://pages.github.com/)
 - Ossar
 - CSSLint
 - ESLint
-- Codacy
 - StyleLint
 
 
