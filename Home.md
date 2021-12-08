@@ -10,7 +10,7 @@ Proof of concept: Browsing reddit, I wanted a more cleaner presentation for all 
 
 ### Current status: 
 
-App is currently deployed online, but has U/I issues with all for the posts that are presented.
+App is currently deployed online. Contributions, Pull request and feature suggestions are more than welcome. 
 
 ### Current hosting / deployment
 
